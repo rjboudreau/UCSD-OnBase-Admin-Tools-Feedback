@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: No GitHub account? Email the tool team
+    url: https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Feedback#report-a-problem-or-suggest-a-change
+    about: Use rjboudreau@ucsd.edu with an OnBase problem or OnBase suggestion subject line.
+  - name: Report a vulnerability privately
+    url: https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Feedback#security
+    about: Do not open a public issue for a security problem.

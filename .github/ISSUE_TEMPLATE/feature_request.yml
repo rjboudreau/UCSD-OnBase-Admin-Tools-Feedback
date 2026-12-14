@@ -1,0 +1,63 @@
+name: Feature request
+description: Propose a new capability or a change to existing behavior.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem before the solution. Triage starts automatically
+        when this is filed. This issue is public; keep internal host names,
+        credentials, and OnBase data out of it, or email rjboudreau@ucsd.edu.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is hard or missing today
+      description: The administrator task you cannot do, or do slowly.
+      placeholder: Reconciling a failed DIP batch means opening the SFTP folder by hand.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like to happen
+      description: The behavior you want, not necessarily the implementation.
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Area
+      options:
+        - Portal - DIP imports
+        - Portal - API explorer
+        - Portal - Active Directory tools
+        - Portal - Unity Script assistant
+        - Portal - Setup, settings, or updates
+        - DIP mover service (live Python service)
+        - Documentation
+        - New tool or module
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workaround or alternatives considered
+      description: What you do now, and anything you already tried.
+    validations:
+      required: false
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who benefits and how often
+      description: One or two sentences on frequency and audience.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Data check
+      options:
+        - label: This request contains no passwords, credentials, or OnBase content.
+          required: true

@@ -1,0 +1,78 @@
+name: Bug report
+description: Report behavior that is broken or not working as documented.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Triage starts automatically when this issue is
+        filed, so detail here means fewer follow-up questions.
+
+        Do not include passwords, SFTP credentials, OnBase data, or internal
+        file contents: this issue is public. If the report needs any of that,
+        email rjboudreau@ucsd.edu instead. For a security issue, email the
+        owner privately; do not file it here.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: The observed behavior, in plain language.
+      placeholder: I clicked Upload Ready and the button stayed disabled.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from a fresh launch when possible.
+      placeholder: |
+        1. Open DIP Imports
+        2. Select project SPF
+        3. Click Begin auto-import
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Area
+      description: Which part of the tools is involved? Pick the closest fit.
+      options:
+        - Portal - DIP imports
+        - Portal - API explorer
+        - Portal - Active Directory tools
+        - Portal - Unity Script assistant
+        - Portal - Setup, settings, or updates
+        - DIP mover service (live Python service)
+        - Documentation
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version in the title bar or About box. "Latest" is not enough to reproduce.
+      placeholder: 0.4.5
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Errors, logs, or screenshots
+      description: Paste the error text, or drag a screenshot in. Remove credentials and data first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Data check
+      options:
+        - label: This report contains no passwords, credentials, or OnBase content.
+          required: true
